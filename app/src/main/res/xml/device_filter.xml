@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nintendo Switch while a USB installer (Tinfoil / DBI / Goldleaf) is open: VID 0x057E, PID 0x3000 -->
+    <usb-device vendor-id="1406" product-id="12288" />
+</resources>

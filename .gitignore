@@ -1,0 +1,17 @@
+.gradle/
+build/
+app/build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+*.keystore
+*.jks
+# Never commit Switch keys, firmware or game files
+*.nsp
+*.nsz
+*.xci
+*.xcz
+prod.keys
+title.keys
